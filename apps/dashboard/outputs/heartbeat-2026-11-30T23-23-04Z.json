@@ -1,0 +1,69 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "heartbeat"
+      },
+      "children": [
+        "alert",
+        "sep",
+        "badges",
+        "summary"
+      ]
+    },
+    "alert": {
+      "type": "Alert",
+      "props": {
+        "title": "🟡 FAILED: heartbeat",
+        "message": "failed 2026-11-30 09:49 UTC, session limit: \"resets 11:10am UTC\".",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge_transient",
+        "badge_recovered"
+      ]
+    },
+    "badge_transient": {
+      "type": "Badge",
+      "props": {
+        "text": "Transient",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "badge_recovered": {
+      "type": "Badge",
+      "props": {
+        "text": "Recovered",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "summary": {
+      "type": "Text",
+      "props": {
+        "text": "1 consecutive failure, recovered by this run. Transient; no action needed unless it repeats.",
+        "variant": "body"
+      },
+      "children": []
+    }
+  }
+}
