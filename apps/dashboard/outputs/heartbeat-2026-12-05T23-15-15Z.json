@@ -1,0 +1,77 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Heartbeat"
+      },
+      "children": [
+        "heading",
+        "sep1",
+        "failed",
+        "sep2",
+        "stalled",
+        "sep3",
+        "memory"
+      ]
+    },
+    "heading": {
+      "type": "Heading",
+      "props": {
+        "text": "🚨 Heartbeat: DEGRADED",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "failed": {
+      "type": "Alert",
+      "props": {
+        "title": "🔴 FAILED: heartbeat",
+        "message": "3 consecutive failures, last failed 2026-12-04 08:35 UTC, last success 2026-12-01 12:12 UTC (>4d). Error: \"You've hit your session limit · resets 9:10am (UTC)\" - Claude usage limit, not a code fault.",
+        "type": "error"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "stalled": {
+      "type": "Alert",
+      "props": {
+        "title": "🟡 STALLED",
+        "message": "PRs #2, #3 open ~15d; #8, #9 open ~4d (all dependabot).",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "memory": {
+      "type": "Alert",
+      "props": {
+        "title": "🔵 MEMORY",
+        "message": "health issues #5 (install-skill) and #7 (heartbeat) still open on GitHub.",
+        "type": "info"
+      },
+      "children": []
+    }
+  }
+}
