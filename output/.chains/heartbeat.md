@@ -1,12 +1,11 @@
-HEARTBEAT_OK · STATUS_PAGE=WATCH. I sent no notification, because the only flag was already reported on 2026-12-05.
+HEARTBEAT_OK · STATUS_PAGE=WATCH. Nothing needed a notification, so I sent none.
 
-- **Failed or stuck skills:** none. Heartbeat's last run succeeded on 2026-12-09 13:37 UTC. It has 0 consecutive failures and a 74% success rate (17 of 23 runs).
-- **Stalled PRs:** the only open items are four dependabot PRs. #2 and #3 are about 20 days old, and #8 and #9 about 9 days old. This is what keeps the page at WATCH.
-- **Urgent issues:** none labelled urgent, and the memory issue index is empty.
-- **Missing skills:** `aeon.yml` has only heartbeat enabled, and it is on schedule.
-- **Token pulse:** I left the section out, since there are no token reports.
+- **Skills:** heartbeat is the only skill in `memory/cron-state.json` that matters here. Its last run succeeded at 2026-12-10 20:11 UTC, with 0 consecutive failures and 18 of 24 runs successful (75%). Nothing is failed or stuck.
+- **Watch item:** four dependabot PRs are still open: #2 and #3 (about 21 days) and #8 and #9 (about 10 days). I reported them in the 2026-12-05 log, so I didn't notify again.
+- **Issues:** no urgent issues, and `memory/issues/INDEX.md` is empty.
+- **Token pulse:** there are no token reports, so I left that section off the status page.
 
 ## Summary
-- I rewrote `docs/status.md`: Overall 🟡 WATCH, Updated 2026-12-10 20:11 UTC, next run heartbeat at 08:00 UTC on 2026-12-11.
-- I created `memory/logs/2026-12-10.md` with the heartbeat entry.
-- Follow-up for you: merge or close the four dependabot PRs, which will clear the WATCH status.
+- Rewrote `docs/status.md` (Updated 2026-12-11 10:37 UTC, overall 🟡 WATCH).
+- Created `memory/logs/2026-12-11.md` with the heartbeat entry.
+- Follow-up for the operator: review or merge the dependabot PRs.
