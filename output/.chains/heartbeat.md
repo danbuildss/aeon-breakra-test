@@ -1,13 +1,12 @@
 HEARTBEAT_OK · STATUS_PAGE=WATCH
 
-The fleet is healthy, and the only flag is four stale dependabot PRs. I sent no notification.
-
-- **Fleet:** heartbeat is the only skill in `cron-state.json` that is enabled in `aeon.yml`. Its last success was 2026-12-12 19:33 UTC, with 0 consecutive failures and 20 of 26 runs succeeded (77%).
-- **PRs:** Dependabot PRs #2, #3, #8 and #9 have been open since 2026-11-20 or 2026-12-01. This was already reported in the 2026-12-05 log, so it falls under the 48h dedup rule and I didn't re-notify. That flag is what makes the page 🟡 WATCH rather than 🟢 OK.
-- **Issues:** No urgent-labelled issues and no open issues in the index.
-- **Token pulse:** I omitted the section because there are no token reports.
+- **Failed or stuck skills:** none. Heartbeat's last success was 2026-12-13 08:11 UTC, with 0 consecutive failures and 21 of 27 runs successful (78%). That is under the 36-hour self-check limit.
+- **Stalled PRs:** dependabot PRs #2, #3, #8 and #9 have been open since 2026-12-01 or earlier. They are the only reason the page reads WATCH. I didn't notify because they were already reported in the 12-05 and 12-13 logs.
+- **Urgent issues:** none. The issue tracker is empty.
+- **Missing skills:** none. Heartbeat is the only enabled skill.
+- **Token pulse:** left out because there are no token reports.
 
 ## Summary
-- Updated `docs/status.md` with the overall status, a 2026-12-13 08:11 UTC timestamp and the heartbeat row.
-- Created `memory/logs/2026-12-13.md` with the `### heartbeat` entry.
-- Follow-up for the operator: merge or close dependabot PRs #2, #3, #8 and #9.
+- Rewrote `docs/status.md` with an updated timestamp of 2026-12-14 13:56 UTC, overall status WATCH, and the next run at 08:00 UTC on 12-15.
+- Created `memory/logs/2026-12-14.md` with the heartbeat entry.
+- No notification sent, and no follow-up needed beyond the operator merging or closing the four dependabot PRs.
