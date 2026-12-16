@@ -1,12 +1,12 @@
-HEARTBEAT_OK · STATUS_PAGE=WATCH. Heartbeat is the only enabled skill and it is healthy. I sent no notification, because the one flag was already reported.
+HEARTBEAT_OK · STATUS_PAGE=WATCH. Nothing new needs attention, so I sent no notification.
 
-- **P0, failed or stuck skills:** nothing. Heartbeat's last success was 2026-12-14 13:56 UTC with 0 consecutive failures, and it has succeeded in 22 of 28 runs.
-- **P1, PRs and issues:** dependabot PRs #2, #3, #8 and #9 are still open and untouched since 2026-12-01. They were already reported in the 2026-12-05 and 2026-12-13 logs, so they are deduped. There are no urgent-labelled issues.
-- **P2, memory:** nothing is flagged for follow-up.
-- **P3, missing skills:** nothing. Only heartbeat is enabled.
-- **Token pulse:** omitted because there are no token reports.
+- **Fleet:** heartbeat is the only skill in `aeon.yml`. Its last success was 2026-12-15 11:23 UTC, about 29h ago, so inside the 36h limit. It has 0 consecutive failures and 23 of 29 runs succeeded (79%).
+- **Why WATCH:** four dependabot PRs (#2, #3, #8, #9) are still open and untouched since 2026-12-01. Earlier logs already reported them, so I didn't re-notify.
+- **Issues:** there are no urgent-labelled issues and no open issues. There are no token reports, so the status page has no Token pulse section.
+- **Cron state:** it also holds entries for `install-skill` and `breakra-check`. Neither is enabled in `aeon.yml`, so I left them off the status page.
 
 ## Summary
-- Regenerated `docs/status.md` (🟡 WATCH, updated 2026-12-15 11:23 UTC, 0 open issues).
-- Created `memory/logs/2026-12-15.md` with the heartbeat entry.
-- Follow-up for the operator: merge or close the four stale dependabot PRs.
+- Rewrote `docs/status.md` with Updated 2026-12-16 16:18 UTC and next run heartbeat at 08:00 UTC on 2026-12-17.
+- Created `memory/logs/2026-12-16.md` with the heartbeat entry.
+- I briefly edited a heading in `memory/logs/2026-12-15.md` by mistake and reverted it, so that file is unchanged.
+- Follow-up: someone should merge or close the stale dependabot PRs.
