@@ -1,0 +1,99 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "heartbeat",
+        "description": "Skill notification"
+      },
+      "children": [
+        "status",
+        "alert",
+        "sep",
+        "stats",
+        "lastSuccess",
+        "errorDetail",
+        "action"
+      ]
+    },
+    "status": {
+      "type": "Badge",
+      "props": {
+        "text": "🔴 FAILED",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "alert": {
+      "type": "Alert",
+      "props": {
+        "title": "heartbeat - 3 consecutive failures",
+        "message": "🔴 FAILED: heartbeat - 3 consecutive failures (last 2026-12-17 21:10 UTC), last success 2026-12-16 16:19 UTC (>36h stale). Error: Claude weekly limit hit (resets 3am UTC). Check usage/quota.",
+        "type": "error"
+      },
+      "children": []
+    },
+    "sep": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "failures",
+        "lastFailure"
+      ]
+    },
+    "failures": {
+      "type": "Stat",
+      "props": {
+        "label": "Consecutive failures",
+        "value": "3",
+        "trend": "down"
+      },
+      "children": []
+    },
+    "lastFailure": {
+      "type": "Stat",
+      "props": {
+        "label": "Last failure",
+        "value": "2026-12-17 21:10 UTC",
+        "trend": "down"
+      },
+      "children": []
+    },
+    "lastSuccess": {
+      "type": "Text",
+      "props": {
+        "text": "Last success: 2026-12-16 16:19 UTC (>36h stale)",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "errorDetail": {
+      "type": "Text",
+      "props": {
+        "text": "Error: Claude weekly limit hit (resets 3am UTC).",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "action": {
+      "type": "Text",
+      "props": {
+        "text": "Check usage/quota.",
+        "variant": "lead"
+      },
+      "children": []
+    }
+  }
+}
