@@ -1,0 +1,87 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "heartbeat",
+        "description": "Skill status"
+      },
+      "children": [
+        "alert",
+        "sep1",
+        "status",
+        "sep2",
+        "note"
+      ]
+    },
+    "alert": {
+      "type": "Alert",
+      "props": {
+        "title": "🔴 FAILED: heartbeat",
+        "message": "failed 2026-12-20 08:44 UTC - \"Your organization has disabled Claude subscription access for Claude Code\"; consecutive_failures 1",
+        "type": "error"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "status": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "badge",
+        "failures",
+        "failedAt"
+      ]
+    },
+    "badge": {
+      "type": "Badge",
+      "props": {
+        "text": "FAILED",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "failures": {
+      "type": "Stat",
+      "props": {
+        "label": "Consecutive failures",
+        "value": "1"
+      },
+      "children": []
+    },
+    "failedAt": {
+      "type": "Stat",
+      "props": {
+        "label": "Failed at",
+        "value": "2026-12-20 08:44 UTC"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "note": {
+      "type": "Text",
+      "props": {
+        "text": "This 15:13 UTC run is executing, so likely transient; check the Claude credential/org access if it recurs.",
+        "variant": "muted"
+      },
+      "children": []
+    }
+  }
+}
