@@ -1,19 +1,11 @@
 HEARTBEAT_OK. Nothing new needed attention, so I sent no notification. The status page reads 🟡 WATCH.
 
-**P0, failed and stuck skills**
-- Heartbeat is the only enabled skill. It failed on 12-20 at 08:44 UTC, then succeeded at 15:13 UTC, so it has recovered.
-- Consecutive failures are 0 and the success rate is 73%. That failure was already reported on 12-20.
-
-**P1, PRs and issues**
-- Dependabot PRs #2, #3, #8 and #9 are still open and stalled. They were already reported on 12-18, so I didn't re-notify.
-- There are no urgent issues and no open memory issues.
-
-**P2 and P3**
-- There are no flagged memory items.
-- No other skills are scheduled, so there was nothing to cross-check.
+- **P0 (failed or stuck skills):** none. Heartbeat is the only enabled skill. Its last success was 2026-12-21 08:48 UTC, with 0 consecutive failures and a 74% success rate (28 of 38 runs).
+- **P1 (PRs and issues):** Dependabot PRs #2, #3, #8 and #9 are still open and stalled. They were already reported on 12-18, so I didn't re-notify. There are no urgent issues.
+- **P2 and P3:** nothing flagged in memory. P3 had nothing to check, since heartbeat is the only enabled skill.
+- **Status page:** the stalled PRs keep it at WATCH. Open issues: 0. Next scheduled run is heartbeat at 08:00 UTC on 2026-12-23.
 
 ## Summary
-- Rewrote `docs/status.md` with Updated 2026-12-21 08:48 UTC and heartbeat shown as ✅ success.
-- Created `memory/logs/2026-12-21.md` with the heartbeat entry.
-- While working I briefly edited a heading in `memory/logs/2026-12-20.md` by mistake. I reverted it, so that file is unchanged.
-- Follow-up: someone should merge or close the four stale Dependabot PRs, which is why the page stays at WATCH.
+- Rewrote `docs/status.md`, with Updated set to 2026-12-22 15:49 UTC.
+- Created `memory/logs/2026-12-22.md` with the `### heartbeat` entry.
+- Follow-up: the operator could review or merge the four Dependabot PRs to clear the WATCH state.
