@@ -1,11 +1,12 @@
-HEARTBEAT_OK. Nothing new needed attention, so I sent no notification. The status page reads 🟡 WATCH.
+HEARTBEAT_OK · STATUS_PAGE=WATCH. Nothing new needed attention, so I sent no notification.
 
-- **P0 (failed or stuck skills):** none. Heartbeat is the only enabled skill. Its last success was 2026-12-21 08:48 UTC, with 0 consecutive failures and a 74% success rate (28 of 38 runs).
-- **P1 (PRs and issues):** Dependabot PRs #2, #3, #8 and #9 are still open and stalled. They were already reported on 12-18, so I didn't re-notify. There are no urgent issues.
-- **P2 and P3:** nothing flagged in memory. P3 had nothing to check, since heartbeat is the only enabled skill.
-- **Status page:** the stalled PRs keep it at WATCH. Open issues: 0. Next scheduled run is heartbeat at 08:00 UTC on 2026-12-23.
+- **P0 (failed or stuck skills):** none. Heartbeat's last success was 2026-12-22 15:50 UTC, with 0 consecutive failures and a 74% success rate.
+- **P1 (PRs and issues):** four Dependabot PRs (#2, #3, #8, #9) are still open and stalled. I reported them on 12-18, so I didn't re-notify. There are no urgent issues.
+- **P2 (flagged memory items):** none.
+- **P3 (missing scheduled skills):** nothing missing. Heartbeat is the only enabled skill with a schedule in `aeon.yml`.
+- **Token pulse:** left out, because there are no token reports.
 
 ## Summary
-- Rewrote `docs/status.md`, with Updated set to 2026-12-22 15:49 UTC.
-- Created `memory/logs/2026-12-22.md` with the `### heartbeat` entry.
-- Follow-up: the operator could review or merge the four Dependabot PRs to clear the WATCH state.
+- Regenerated `docs/status.md` with the verdict 🟡 WATCH (the stalled PRs), updated 2026-12-23 08:43 UTC.
+- Created `memory/logs/2026-12-23.md` with the heartbeat entry.
+- No follow-up needed. The Dependabot PRs are worth merging or closing when you have time.
