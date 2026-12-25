@@ -1,13 +1,13 @@
-The ambient fleet check is done and nothing new needs attention, so I sent no notification. I wrote `docs/status.md` with the status at WATCH, and added the day's entry to `memory/logs/2026-12-24.md`.
+The heartbeat check finished with nothing new to report, so I sent no notification. The status page reads 🟡 WATCH.
 
-- **P0:** There are no failed or stuck skills. Heartbeat is the only enabled skill. Its last success was 2026-12-23 08:43 UTC, with 0 consecutive failures and a 75% success rate.
-- **P1:** Dependabot PRs #2, #3, #8 and #9 have been open for more than 24h. I reported them on 12-18, so I didn't send them again. There are no urgent issues.
-- **P2/P3:** No memory items are flagged and no memory issues are open. I found no missing scheduled skills.
+**Ambient check, 2026-12-25 08:56 UTC**
+- **P0:** No skills are failed or stuck. Heartbeat last succeeded on 12-24 at 08:46 UTC with 0 consecutive failures and a 76% success rate. Its last failure was on 12-20, and it has recovered since.
+- **P1:** Dependabot PRs #2, #3, #8 and #9 are still open past 24h. They were already reported on 12-18, so I didn't re-notify. Issues #5 and #7 are the open health-tracker issues for install-skill and heartbeat. Neither has an urgent label, and `memory/issues/INDEX.md` has no open rows.
+- **P2/P3:** Nothing flagged in memory. Heartbeat is the only enabled skill, so there are no missing scheduled skills.
 
-The stalled PRs are why the page reads WATCH instead of OK. The status page now shows Updated 2026-12-24 08:45 UTC, and the next heartbeat run is 2026-12-25 08:00 UTC.
-
-I briefly edited a heading in `memory/logs/2026-12-23.md` by mistake and put it back. The file is unchanged from how I found it.
+I made one stray edit to the 12-24 log heading and reverted it. I also wrote the wrong status in the status page's heartbeat row at first and corrected it to ✅ success.
 
 ## Summary
-- Modified `docs/status.md` and created `memory/logs/2026-12-24.md`.
-- The Dependabot PRs still need a decision from you: merge or close them.
+- Rewrote `docs/status.md` with Updated 2026-12-25 08:56 UTC and Overall 🟡 WATCH. The WATCH rating comes from the recovered failure and the stalled PRs.
+- Created `memory/logs/2026-12-25.md` with the `### heartbeat` entry: `HEARTBEAT_OK · STATUS_PAGE=WATCH`.
+- No follow-up is needed. The Dependabot PRs can be merged or closed whenever the operator chooses.
