@@ -1,12 +1,13 @@
-The fleet check found nothing new, so I sent no notification. The status page reads 🟡 WATCH, only because four Dependabot PRs have been open for weeks.
+HEARTBEAT_OK · STATUS_PAGE=WATCH. Nothing new needs attention, so I sent no notification.
 
-- **Failed or stuck skills:** none. Heartbeat is the only enabled skill. It last succeeded on 2026-12-26 at 08:36 UTC, with 0 consecutive failures and a 77% success rate.
-- **Open PRs:** #2, #3, #8 and #9 are all Dependabot bumps, untouched since 2026-12-01. They were already reported on 12-18, so I didn't re-notify.
-- **Open issues:** #5 and #7 are health trackers. `memory/issues/INDEX.md` has no open rows, and nothing is labeled urgent.
-- **Memory and scheduling:** nothing in `memory/MEMORY.md` is flagged, and no skill is overdue.
-- **Token pulse:** omitted, because there is no token report.
+- **Skills:** none failed or stuck. Heartbeat is the only enabled skill. Its last success was 2026-12-27 10:08 UTC, with 0 consecutive failures and a 77% success rate.
+- **PRs:** Dependabot PRs #2, #3, #8 and #9 are still open and more than 24h old. They were already reported on 12-18, so I didn't re-notify. They are the reason the page reads WATCH instead of OK.
+- **Issues:** open issues #5 and #7 are health trackers, and nothing is labeled urgent.
+- **Memory:** nothing in `memory/MEMORY.md` is flagged for follow-up.
 
 ## Summary
-- Rewrote `docs/status.md` with an updated time of 2026-12-27 10:08 UTC.
-- Created `memory/logs/2026-12-27.md` with the `### heartbeat` entry.
-- Follow-up: the four Dependabot PRs still need review or closing.
+- **Created or updated:**
+  - `docs/status.md`: regenerated with Updated 2026-12-28 09:43 UTC.
+  - `memory/logs/2026-12-28.md`: new `### heartbeat` entry.
+- **Slip:** I briefly edited a heading in `memory/logs/2026-12-27.md` by mistake and reverted it, so that file is unchanged.
+- **Follow-up:** the four Dependabot PRs need merging or closing, which would clear the WATCH state.
