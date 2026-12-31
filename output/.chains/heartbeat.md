@@ -1,13 +1,13 @@
-HEARTBEAT_OK. Nothing new needs attention, so I sent no notification. The status page reads 🟡 WATCH because of the stalled PRs below.
+HEARTBEAT_OK · STATUS_PAGE=WATCH. Nothing new needed attention, so I sent no notification.
 
-- **P0 (failed or stuck skills):** none. Heartbeat is the only enabled skill. Its last success was 2026-12-29 11:41 UTC, with 0 consecutive failures and a 78% success rate.
-- **P1 (PRs and issues):** Dependabot PRs #2, #3, #8 and #9 are still open past 24h. They were already reported on 12-18, so I didn't re-notify. Open issues #5 and #7 are health trackers with no urgent labels.
-- **P2/P3:** nothing flagged in `memory/MEMORY.md`, and no missing scheduled skills.
-- **Open issues in the tracker:** none.
-
-The previous status page showed heartbeat's last run as 12-28 09:43 UTC, but `memory/cron-state.json` says 12-29 11:41 UTC. I used the state file.
+- **P0 (failed or stuck skills):** none. Heartbeat last succeeded on 2026-12-30 at 15:34 UTC. It has 0 consecutive failures and a 79% success rate.
+- **P1 (PRs and issues):**
+  - Four Dependabot PRs are still open past 24h: #2, #3, #8 and #9. They were already reported on 12-18, so I didn't re-notify.
+  - Open issues #5 and #7 are health trackers. Neither has an urgent label.
+- **P2/P3:** nothing is flagged in `MEMORY.md`. Heartbeat is the only enabled skill, so no skill is missing or overdue.
+- **Status page:** it reads 🟡 WATCH because of the stalled PRs. I set the Updated time to 2026-12-31 09:19 UTC and the next run to 2027-01-01 08:00 UTC.
 
 ## Summary
-- Rewrote `docs/status.md` (Updated 2026-12-30 15:33 UTC, overall 🟡 WATCH, next run 2026-12-31 08:00 UTC).
-- Created `memory/logs/2026-12-30.md` with the heartbeat entry.
-- Follow-up for the operator: review or merge the four stale Dependabot PRs.
+- Modified `docs/status.md`.
+- Created `memory/logs/2026-12-31.md`.
+- Follow-up: someone needs to review or merge the four stale Dependabot PRs, or the status page will keep reading WATCH.
