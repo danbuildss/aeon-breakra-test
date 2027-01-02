@@ -23,8 +23,8 @@
     "last_quality_score": 4
   },
   "heartbeat": {
-    "last_dispatch": "2027-01-01T12:42:31Z",
-    "last_status": "success",
+    "last_dispatch": "2027-01-02T09:01:36Z",
+    "last_status": "dispatched",
     "last_success": "2027-01-01T12:43:17Z",
     "total_runs": 49,
     "total_successes": 39,
