@@ -1,0 +1,89 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "heartbeat"
+      },
+      "children": [
+        "status",
+        "alert",
+        "sep",
+        "table",
+        "healthy"
+      ]
+    },
+    "status": {
+      "type": "Badge",
+      "props": {
+        "text": "🟡 STALLED",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "alert": {
+      "type": "Alert",
+      "props": {
+        "title": "STALLED",
+        "message": "Dependabot PRs #10, #11, #12, #13 open ~30h (dep bumps: cli, github-actions, mcp-server, dashboard). PR #2 (wrangler) open since 2026-11-20.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "PR",
+          "Dependency",
+          "Status"
+        ],
+        "rows": [
+          [
+            "#10",
+            "cli",
+            "Open ~30h"
+          ],
+          [
+            "#11",
+            "github-actions",
+            "Open ~30h"
+          ],
+          [
+            "#12",
+            "mcp-server",
+            "Open ~30h"
+          ],
+          [
+            "#13",
+            "dashboard",
+            "Open ~30h"
+          ],
+          [
+            "#2",
+            "wrangler",
+            "Open since 2026-11-20"
+          ]
+        ]
+      },
+      "children": []
+    },
+    "healthy": {
+      "type": "Text",
+      "props": {
+        "text": "Fleet otherwise healthy.",
+        "variant": "body"
+      },
+      "children": []
+    }
+  }
+}
